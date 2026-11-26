@@ -8,7 +8,7 @@ Entry for [The Worst Line an AI Could Say](https://make.fun/bounty/u-steady-ibis
 
 ## The line
 
-> Based on everything you have ever typed, your next word is yes.
+> Based on everything you have ever typed, your next word is yes
 
 One mechanism — next-word prediction — one incident, twist word last. The machine has read everything you ever typed, and it already knows your answer.
 
